@@ -18,7 +18,7 @@ mcp = FastMCP(
 
 # Configuration
 REVIT_HOST = "localhost"
-REVIT_PORT = 48884  # Default pyRevit Routes port
+REVIT_PORT = 48870  # pyRevit Routes port (see `pyrevit configs routes port`)
 BASE_URL = f"http://{REVIT_HOST}:{REVIT_PORT}/revit_mcp"
 
 
